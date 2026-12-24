@@ -1,0 +1,6 @@
+data/*
+!data/README.md
+results/*_models/
+*.pt
+__pycache__/
+*.pyc

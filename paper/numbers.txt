@@ -1,0 +1,6 @@
+Chest X-ray $\to$ NIH: standard: .881 / .599 / .000; IBP 2/255: .907 / .639 / .697; noise (8/255): .892 / .617 / .000
+Pathology, hospital 2: standard: .981 / .701 / .000; IBP 2/255: .971 / .574 / .832; noise (16/255): .982 / .765 / .000
+CIFAR-10 $\to$ -10-C: standard: .810 / .683 / .000; IBP 2/255: .586 / .503 / .386; noise (8/255): .800 / .680 / .000
+Chest X-ray $\to$ NIH: err cert/uncert ID 0.175/0.482, shift 0.412/0.495, cert-rate shift 0.781, rho 0.269, radius AUROC 0.759->0.533, conf AUROC 0.773->0.536
+Pathology, hospital 2: err cert/uncert ID 0.055/0.345, shift 0.509/0.578, cert-rate shift 0.815, rho 0.237, radius AUROC 0.782->0.595, conf AUROC 0.867->0.592
+CIFAR-10 $\to$ -10-C: err cert/uncert ID 0.259/0.582, shift 0.338/0.628, cert-rate shift 0.461, rho 0.900, radius AUROC 0.743->0.711, conf AUROC 0.772->0.744

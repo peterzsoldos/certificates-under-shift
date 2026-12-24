@@ -1,0 +1,15 @@
+\begin{tabular}{llccc}\toprule
+ setting & training & in-dist. & shift & certified\\
+\midrule
+\multirow{3}{*}{Chest X-ray $\to$ NIH} & standard & .881{\scriptsize$\pm$.018} & .599{\scriptsize$\pm$.016} & .000{\scriptsize$\pm$.000}\\
+ & IBP 2/255 & .907{\scriptsize$\pm$.004} & .639{\scriptsize$\pm$.027} & .697{\scriptsize$\pm$.017}\\
+ & noise (8/255) & .892{\scriptsize$\pm$.007} & .617{\scriptsize$\pm$.014} & .000{\scriptsize$\pm$.000}\\
+\midrule
+\multirow{3}{*}{Pathology, hospital 2} & standard & .981{\scriptsize$\pm$.001} & .701{\scriptsize$\pm$.066} & .000{\scriptsize$\pm$.000}\\
+ & IBP 2/255 & .971{\scriptsize$\pm$.004} & .574{\scriptsize$\pm$.034} & .832{\scriptsize$\pm$.013}\\
+ & noise (16/255) & .982{\scriptsize$\pm$.000} & .765{\scriptsize$\pm$.013} & .000{\scriptsize$\pm$.000}\\
+\midrule
+\multirow{3}{*}{CIFAR-10 $\to$ -10-C} & standard & .810{\scriptsize$\pm$.004} & .683{\scriptsize$\pm$.013} & .000{\scriptsize$\pm$.000}\\
+ & IBP 2/255 & .586{\scriptsize$\pm$.012} & .503{\scriptsize$\pm$.007} & .386{\scriptsize$\pm$.004}\\
+ & noise (8/255) & .800{\scriptsize$\pm$.005} & .680{\scriptsize$\pm$.013} & .000{\scriptsize$\pm$.000}\\
+\bottomrule\end{tabular}

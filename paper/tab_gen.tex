@@ -1,0 +1,13 @@
+\begin{tabular}{llcccc}\toprule
+ shift series & network & classes & rank corr. & median $\rho$ & IBP $-$ std.\\
+ & & & ($\rho$, retained acc.) & (acc. $\le$ half) & (shift metric)\\
+\midrule
+CIFAR-10-C & CNN (4 conv) & 10 & 0.87 & 0.44 & $-$0.18\\
+Pathology, synthetic & CNN (4 conv) & 2 & 0.68 & -- & $-$0.13\\
+Chest X-ray & CNN (4 conv) & 2 & -- & -- & +0.04\\
+\midrule
+CIFAR-10-C & deep CNN (6 conv) & 10 & 0.91 & 0.35 & $-$0.20\\
+CIFAR-10-C & MLP (3 dense) & 10 & 0.79 & 0.43 & $-$0.06\\
+BloodMNIST, synthetic & CNN (4 conv) & 8 & 0.65 & 0.37 & +0.01\\
+OrganAMNIST, synthetic & CNN (4 conv) & 11 & 0.88 & 0.48 & $-$0.01\\
+\bottomrule\end{tabular}
